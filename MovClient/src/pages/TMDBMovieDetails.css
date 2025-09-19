@@ -1,0 +1,274 @@
+.tmdb-movie-details-loading,
+.tmdb-movie-details-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  padding: 2rem;
+  text-align: center;
+}
+
+.tmdb-movie-details-loading p {
+  margin-top: 1rem;
+  color: #666;
+}
+
+.tmdb-movie-details {
+  min-height: 100vh;
+  background: #000;
+  color: white;
+}
+
+.tmdb-movie-hero {
+  position: relative;
+  min-height: 70vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.tmdb-movie-hero-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  width: 100%;
+}
+
+.tmdb-movie-poster {
+  flex-shrink: 0;
+}
+
+.hero-poster {
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid gold;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease;
+}
+
+.hero-poster:hover {
+  transform: scale(1.05);
+}
+
+.tmdb-movie-info {
+  flex: 1;
+  padding: 1rem 0;
+}
+
+.tmdb-movie-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  color: white;
+}
+
+.tmdb-movie-meta {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.tmdb-movie-year,
+.tmdb-movie-rating,
+.tmdb-movie-runtime {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 500;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.tmdb-movie-genres {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.genre-tag {
+  background: gold;
+  color: black;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.tmdb-movie-overview {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+}
+
+.tmdb-movie-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.tmdb-movie-actions .btn {
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tmdb-movie-actions .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.tmdb-movie-content {
+  padding: 3rem 0;
+  background: #000;
+}
+
+.tmdb-movie-backdrops,
+.tmdb-movie-cast {
+  margin-bottom: 3rem;
+}
+
+.tmdb-movie-backdrops h3,
+.tmdb-movie-cast h3 {
+  color: gold;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.backdrop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.backdrop-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.backdrop-image:hover {
+  transform: scale(1.02);
+  border-color: gold;
+}
+
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+.cast-member {
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.cast-member:hover {
+  transform: translateY(-5px);
+}
+
+.cast-photo {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  transition: border-color 0.3s ease;
+}
+
+.cast-member:hover .cast-photo {
+  border-color: gold;
+}
+
+.cast-name {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: white;
+}
+
+.cast-character {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .tmdb-movie-hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .hero-poster {
+    width: 250px;
+    height: 375px;
+    margin: 0 auto;
+  }
+  
+  .tmdb-movie-title {
+    font-size: 2rem;
+  }
+  
+  .tmdb-movie-meta {
+    justify-content: center;
+  }
+  
+  .tmdb-movie-actions {
+    justify-content: center;
+  }
+  
+  .backdrop-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+  
+  .cast-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .tmdb-movie-hero {
+    min-height: 60vh;
+  }
+  
+  .tmdb-movie-title {
+    font-size: 1.5rem;
+  }
+  
+  .tmdb-movie-meta {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .tmdb-movie-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .tmdb-movie-actions .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
